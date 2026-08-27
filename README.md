@@ -10,8 +10,8 @@ prebuilt binary (XCFramework) via CocoaPods and Swift Package Manager.
   already be integrated in your app.
 - The Google Mobile Ads SDK must also be present.
 
-This package does not bundle either dependency — it links against the MAX and Google Mobile
-Ads SDKs that are already part of your app target.
+The CocoaPods spec and the SPM package both declare AppLovinSDK and Google Mobile Ads as
+dependencies, so they are resolved automatically.
 
 ## Installation (CocoaPods)
 
