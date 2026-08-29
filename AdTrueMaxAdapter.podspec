@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'AdTrueMaxAdapter'
-  s.version          = '1.0.0'
+  s.version          = '1.0.1'
   s.summary          = 'AdTrue custom mediation adapter for AppLovin MAX.'
   s.homepage         = 'https://adtrue.com'
   s.license          = { :type => 'Proprietary', :text => 'Copyright AdTrue. All rights reserved.' }
